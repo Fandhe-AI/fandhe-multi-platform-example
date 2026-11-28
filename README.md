@@ -30,7 +30,7 @@ gen/              cargo fandhe gen の出力（git 管理外）
 
 ## 前提
 
-- Rust（`rust-toolchain.toml` の版）。ターゲット `aarch64-linux-android`・`x86_64-linux-android`・`aarch64-apple-ios-sim`
+- Rust（`rust-toolchain.toml` の `channel = "stable"`。最新の stable に追従する）。ターゲット `aarch64-linux-android`・`x86_64-linux-android`・`aarch64-apple-ios-sim`
 - Android: JDK 17 以上、Android SDK（platform 35・build-tools 36）、NDK、`cargo install cargo-ndk`、Gradle 9.5 以上
 - iOS: Xcode、起動済みのシミュレータ
 
