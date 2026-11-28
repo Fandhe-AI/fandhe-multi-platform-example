@@ -1,3 +1,6 @@
+# Rust は版を固定せず、最新の stable に追従する（Fandhe-AI/actions の docs/runner-policy.md「6. Rust の版」。
+# 2026-11-28 オーナー判断。リポジトリが増えても版の更新を各リポジトリで行わないため）。
+# 新しい stable で CI が失敗したら、そのときにこのリポジトリ側を直す（新しい lint への対応など）。
 [toolchain]
-channel = "1.99.1"
+channel = "stable"
 components = ["rustfmt", "clippy"]
